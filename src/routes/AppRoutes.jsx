@@ -5,6 +5,8 @@ import Home from '../pages/Home.jsx';
 import About from '../pages/About.jsx';
 import Contact from '../pages/Contact.jsx';
 import Verify from '../pages/Verify.jsx';
+import Documents from '../pages/Documents.jsx';
+import Report from '../pages/Report.jsx';
 import NotFound from '../pages/NotFound.jsx';
 import Login from '../pages/admin/Login.jsx';
 import Dashboard from '../pages/admin/Dashboard.jsx';
@@ -25,6 +27,8 @@ export default function AppRoutes() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/verify" element={<Verify />} />
         <Route path="/verify/:certificateId" element={<Verify />} />
+        <Route path="/documents" element={<Documents />} />
+        <Route path="/report" element={<Report />} />
       </Route>
 
       <Route path="/admin/login" element={<Login />} />

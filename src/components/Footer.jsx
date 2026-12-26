@@ -4,7 +4,7 @@ import Logo from './Logo.jsx';
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-slate-800 bg-slate-950 text-slate-300">
+    <footer className="relative overflow-hidden border-t border-slate-800 bg-slate-950 text-slate-300 print:hidden">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-500 to-transparent opacity-70" />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-12">
         <div className="md:col-span-5">
@@ -33,6 +33,12 @@ export default function Footer() {
             </Link>
             <Link to="/contact" className="text-slate-400 transition hover:text-white">
               Contact support
+            </Link>
+            <Link to="/documents" className="text-slate-400 transition hover:text-white">
+              Documentation
+            </Link>
+            <Link to="/report" className="text-slate-400 transition hover:text-white">
+              Project Report
             </Link>
           </div>
         </div>
