@@ -37,8 +37,14 @@ export default function Footer() {
             <Link to="/documents" className="text-slate-400 transition hover:text-white">
               Documentation
             </Link>
+            <Link to="/synopsis" className="text-slate-400 transition hover:text-white">
+              Phase I: Synopsis
+            </Link>
             <Link to="/report" className="text-slate-400 transition hover:text-white">
-              Project Report
+              Phase II: Project Report
+            </Link>
+            <Link to="/viva" className="text-slate-400 transition hover:text-white">
+              PPT &amp; Viva Script
             </Link>
           </div>
         </div>

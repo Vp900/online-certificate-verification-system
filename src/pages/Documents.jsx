@@ -13,6 +13,7 @@ import {
   Workflow,
 } from 'lucide-react';
 import Reveal from '../components/Reveal.jsx';
+import AcademicNav, { useAcademicMeta } from '../components/AcademicNav.jsx';
 
 const techStack = [
   { name: 'React 19.1.0', role: 'Component-based UI & state management', category: 'Frontend' },
@@ -51,9 +52,12 @@ const tables = [
 ];
 
 export default function Documents() {
+  const { meta, updateField } = useAcademicMeta();
+
   return (
     <div className="bg-grid-pattern py-12 sm:py-16">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
+        <AcademicNav meta={meta} updateField={updateField} showMetaForm={false} />
         {/* Header */}
         <Reveal>
           <div className="rounded-3xl bg-slate-950 p-8 text-white shadow-2xl sm:p-10">
