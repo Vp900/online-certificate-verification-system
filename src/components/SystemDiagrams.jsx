@@ -122,3 +122,50 @@ export function VerificationSequenceDiagram() {
     </div>
   );
 }
+
+export function UseCaseDiagram() {
+  return (
+    <div className="rounded-2xl border border-slate-200 bg-white p-4">
+      <p className="mb-3 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+        Figure 4.4: System Use Case Diagram
+      </p>
+      <svg viewBox="0 0 720 250" className="mx-auto w-full max-w-2xl" role="img" aria-label="Use Case Diagram">
+        <rect x="190" y="14" width="340" height="222" rx="14" fill="#f8fafc" stroke="#94a3b8" strokeWidth="1.5" />
+        <text x="360" y="34" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#334155">CertiVerify System Boundary</text>
+
+        {/* Left Actor: Public Visitor */}
+        <circle cx="75" cy="88" r="14" fill="#eef2ff" stroke="#4f46e5" strokeWidth="2" />
+        <line x1="75" y1="102" x2="75" y2="145" stroke="#4f46e5" strokeWidth="2" />
+        <line x1="55" y1="118" x2="95" y2="118" stroke="#4f46e5" strokeWidth="2" />
+        <line x1="75" y1="145" x2="58" y2="175" stroke="#4f46e5" strokeWidth="2" />
+        <line x1="75" y1="145" x2="92" y2="175" stroke="#4f46e5" strokeWidth="2" />
+        <text x="75" y="196" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1e1b4b">Public Visitor</text>
+
+        {/* Right Actor: Administrator */}
+        <circle cx="645" cy="88" r="14" fill="#ecfdf5" stroke="#059669" strokeWidth="2" />
+        <line x1="645" y1="102" x2="645" y2="145" stroke="#059669" strokeWidth="2" />
+        <line x1="625" y1="118" x2="665" y2="118" stroke="#059669" strokeWidth="2" />
+        <line x1="645" y1="145" x2="628" y2="175" stroke="#059669" strokeWidth="2" />
+        <line x1="645" y1="145" x2="662" y2="175" stroke="#059669" strokeWidth="2" />
+        <text x="645" y="196" textAnchor="middle" fontSize="11" fontWeight="700" fill="#064e3b">Administrator</text>
+
+        {[
+          { y: 66, label: 'Verify Certificate by ID / QR', actor: 'left' },
+          { y: 106, label: 'Submit Contact Inquiry', actor: 'left' },
+          { y: 146, label: 'Issue / Edit / Revoke Certificates', actor: 'right' },
+          { y: 186, label: 'View Audit Logs & Inbox', actor: 'right' },
+        ].map((uc) => (
+          <g key={uc.label}>
+            <ellipse cx="360" cy={uc.y} rx="135" ry="16" fill="#ffffff" stroke="#4f46e5" strokeWidth="1.5" />
+            <text x="360" y={uc.y + 4} textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#1e293b">{uc.label}</text>
+            {uc.actor === 'left' ? (
+              <line x1="100" y1="115" x2="225" y2={uc.y} stroke="#64748b" strokeWidth="1.3" />
+            ) : (
+              <line x1="620" y1="115" x2="495" y2={uc.y} stroke="#64748b" strokeWidth="1.3" />
+            )}
+          </g>
+        ))}
+      </svg>
+    </div>
+  );
+}

@@ -3,6 +3,7 @@ import AcademicNav, { useAcademicMeta } from '../components/AcademicNav.jsx';
 import {
   ContextDiagram,
   ErDiagram,
+  UseCaseDiagram,
   VerificationSequenceDiagram,
 } from '../components/SystemDiagrams.jsx';
 
@@ -360,6 +361,7 @@ export default function Report() {
               <ContextDiagram />
               <ErDiagram />
               <VerificationSequenceDiagram />
+              <UseCaseDiagram />
             </div>
           </ReportSection>
 

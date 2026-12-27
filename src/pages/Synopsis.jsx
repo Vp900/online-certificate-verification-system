@@ -242,6 +242,140 @@ export default function Synopsis() {
             </p>
           </div>
         </article>
+
+        {/* Full Annexure I: Project Guide Registration Form */}
+        <article className="card mt-8 space-y-5 p-8 sm:p-10 print:mt-10 print:break-before-page print:border-0 print:p-0 print:shadow-none">
+          <div className="border-b border-slate-200 pb-3 text-center">
+            <p className="text-xs font-bold uppercase tracking-widest text-slate-500">Annexure I</p>
+            <h2 className="mt-1 text-lg font-extrabold uppercase text-slate-900">
+              Project Guide Registration Form
+            </h2>
+            <p className="text-xs text-slate-500">(To be submitted to the Project Steering Committee)</p>
+          </div>
+
+          <div className="flex flex-col justify-between gap-4 sm:flex-row">
+            <div className="space-y-1.5 text-sm text-slate-700">
+              <p><strong>1. Name of the Proposed Project Guide:</strong> {meta.guideName}</p>
+              <p><strong>2. Date of Birth:</strong> ________________________</p>
+              <p><strong>3. Present Employer:</strong> {meta.guideOrganization}</p>
+              <p><strong>4. Designation:</strong> {meta.guideDesignation}</p>
+              <p><strong>5. Contact Details:</strong></p>
+              <p className="pl-4 text-xs">i) Residential Address: ________________________________________</p>
+              <p className="pl-4 text-xs">ii) Office Address: ___________________________________________</p>
+              <p className="pl-4 text-xs">iii) Communication Address: Residential / Official (tick any one)</p>
+              <p className="pl-4 text-xs">iv) Contact No.: _____________________ v) E-mail ID: _____________________</p>
+            </div>
+            <div className="flex h-32 w-28 shrink-0 items-center justify-center rounded-xl border-2 border-dashed border-slate-300 p-2 text-center text-xs text-slate-400">
+              Affix Guide&apos;s Latest Photo
+            </div>
+          </div>
+
+          <div>
+            <p className="text-sm font-bold text-slate-800">
+              6. Education Qualification (start with highest qualification):
+            </p>
+            <div className="mt-2 overflow-x-auto rounded-lg border border-slate-200">
+              <table className="min-w-full text-left text-xs">
+                <thead className="bg-slate-50 font-bold text-slate-600">
+                  <tr>
+                    <th className="border-b px-2.5 py-2">S.No</th>
+                    <th className="border-b px-2.5 py-2">Degree</th>
+                    <th className="border-b px-2.5 py-2">Specialization</th>
+                    <th className="border-b px-2.5 py-2">Year</th>
+                    <th className="border-b px-2.5 py-2">Institution / University</th>
+                    <th className="border-b px-2.5 py-2">Class</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[1, 2, 3].map((n) => (
+                    <tr key={n} className="border-b last:border-b-0">
+                      <td className="px-2.5 py-3 text-slate-400">{n}</td>
+                      <td className="px-2.5 py-3" />
+                      <td className="px-2.5 py-3" />
+                      <td className="px-2.5 py-3" />
+                      <td className="px-2.5 py-3" />
+                      <td className="px-2.5 py-3" />
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="space-y-2 text-sm text-slate-700">
+            <p><strong>7. Area of Specialization / Interest:</strong> Web Development, Cloud Computing, Databases</p>
+            <p><strong>8. Total Years of Experience:</strong> ___________ Years (Attach Experience Letters)</p>
+          </div>
+
+          <div className="overflow-x-auto rounded-lg border border-slate-200">
+            <table className="min-w-full text-left text-xs">
+              <thead className="bg-slate-50 font-bold text-slate-600">
+                <tr>
+                  <th className="border-b px-2.5 py-2">S.No</th>
+                  <th className="border-b px-2.5 py-2">Name of Organization</th>
+                  <th className="border-b px-2.5 py-2">Designation</th>
+                  <th className="border-b px-2.5 py-2">From</th>
+                  <th className="border-b px-2.5 py-2">To</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[1, 2].map((n) => (
+                  <tr key={n} className="border-b last:border-b-0">
+                    <td className="px-2.5 py-3 text-slate-400">{n}</td>
+                    <td className="px-2.5 py-3" />
+                    <td className="px-2.5 py-3" />
+                    <td className="px-2.5 py-3" />
+                    <td className="px-2.5 py-3" />
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <p className="text-xs italic text-slate-600">
+            I hereby declare that the information provided by me is true. I agree with the rules
+            and regulations given by the University.
+          </p>
+          <p className="pt-4 text-right text-sm font-semibold text-slate-800">
+            Signature (Proposed Guide)
+          </p>
+
+          <div className="border-t border-slate-200 pt-4">
+            <p className="text-xs font-bold uppercase text-slate-700 underline">(For Office Use)</p>
+            <div className="mt-2 overflow-x-auto rounded-lg border border-slate-200">
+              <table className="min-w-full text-left text-xs">
+                <thead className="bg-slate-50 font-bold text-slate-600">
+                  <tr>
+                    <th className="border-b px-2.5 py-1.5">Sl. No</th>
+                    <th className="border-b px-2.5 py-1.5">Document Verified</th>
+                    <th className="border-b px-2.5 py-1.5">Yes</th>
+                    <th className="border-b px-2.5 py-1.5">No</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {[
+                    'Qualification',
+                    'Experience',
+                    'PAN Card (in case of Domestic Guide)',
+                    'Passport (in case of Foreign Guide)',
+                    'Approved for Department / Specialization',
+                  ].map((item, idx) => (
+                    <tr key={item}>
+                      <td className="px-2.5 py-1.5">{idx + 1}</td>
+                      <td className="px-2.5 py-1.5">{item}</td>
+                      <td className="px-2.5 py-1.5" />
+                      <td className="px-2.5 py-1.5" />
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="mt-8 flex justify-between text-xs font-bold text-slate-700">
+              <span>Signature (Faculty in-charge)</span>
+              <span>Signature (Project Steering Committee)</span>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   );
