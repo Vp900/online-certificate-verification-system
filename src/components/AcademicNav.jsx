@@ -7,7 +7,7 @@ const STORAGE_KEY = 'certiverify_academic_meta_v1';
 const DEFAULT_META = {
   studentName: 'Vikas Pal',
   rollNo: '231450XXXX',
-  guideName: 'Dr. / Prof. [Guide Name]',
+  guideName: '[Guide Name]',
   guideDesignation: 'Assistant Professor / Senior Engineer',
   guideOrganization: 'Department of Computer Applications',
   sessionYear: '2025-2026',

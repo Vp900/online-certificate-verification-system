@@ -85,7 +85,12 @@ export default function Report() {
               diligence, and adheres to the standards expected by the institution. It has not been
               submitted to any other institution for any degree, diploma, or certificate.
             </p>
-            <div className="pt-8 text-sm text-slate-800">
+            <div className="pt-4 text-sm text-slate-800">
+              <img
+                src="/signatures/guide-sign.png"
+                alt="Guide Signature"
+                className="mb-1 h-12 w-auto object-contain grayscale contrast-125 mix-blend-multiply"
+              />
               <p className="font-semibold">[Guide&apos;s Signature]</p>
               <p className="mt-3 font-bold">{meta.guideName}</p>
               <p>{meta.guideDesignation}</p>
@@ -131,7 +136,12 @@ export default function Report() {
               I also declare that I have adhered to all the guidelines and standards required for
               academic honesty and have cited all sources wherever used.
             </p>
-            <div className="pt-8 text-sm text-slate-800">
+            <div className="pt-4 text-sm text-slate-800">
+              <img
+                src="/signatures/student-sign.jpg"
+                alt="Student Signature"
+                className="mb-1 h-12 w-auto object-contain grayscale contrast-125 mix-blend-multiply"
+              />
               <p className="font-semibold">[Student&apos;s Signature]</p>
               <p className="mt-3 font-bold">{meta.studentName}</p>
               <p className="font-mono text-xs">{meta.rollNo}</p>
