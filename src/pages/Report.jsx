@@ -87,7 +87,7 @@ export default function Report() {
             </p>
             <div className="pt-4 text-sm text-slate-800">
               <img
-                src="/signatures/guide-sign.png"
+                src="/signatures/student-sign.jpg"
                 alt="Guide Signature"
                 className="mb-1 h-12 w-auto object-contain grayscale contrast-125 mix-blend-multiply"
               />
@@ -138,7 +138,7 @@ export default function Report() {
             </p>
             <div className="pt-4 text-sm text-slate-800">
               <img
-                src="/signatures/student-sign.jpg"
+                src="/signatures/guide-sign.png"
                 alt="Student Signature"
                 className="mb-1 h-12 w-auto object-contain grayscale contrast-125 mix-blend-multiply"
               />

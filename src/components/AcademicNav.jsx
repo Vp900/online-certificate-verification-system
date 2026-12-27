@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { BookOpen, FileCheck, FileText, Mic, Printer } from 'lucide-react';
 
-const STORAGE_KEY = 'certiverify_academic_meta_v1';
+const STORAGE_KEY = 'certiverify_academic_meta_v2';
 
 const DEFAULT_META = {
   studentName: 'Vikas Pal',
